@@ -1,0 +1,19 @@
+HOW TO RUN THE MAZE GAME
+========================
+
+Run it on Emu8086.
+
+Steps:
+1. Open Emu8086.
+2. Click "open" (or File -> Open) and select maze.asm.
+3. Click "emulate" (or press F5) - the emulator window opens.
+4. Click "run".
+5. Play in the emulator screen window:
+      - Press any key on the welcome screen to start.
+      - Move with the ARROW KEYS or W / A / S / D.
+      - Reach the X (top-right) to win.
+      - Avoid the red E enemies.
+      - Press ESC to quit at any time.
+
+Note: if the emulator screen window does not appear, click the
+"screen" button in the emulator toolbar.
